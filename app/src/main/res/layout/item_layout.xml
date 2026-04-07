@@ -11,6 +11,7 @@
         android:id="@+id/ivImagen"
         android:layout_width="100dp"
         android:layout_height="100dp"
+        android:scaleType="centerCrop"
         app:srcCompat="@drawable/ic_launcher_foreground" />
 
     <LinearLayout
